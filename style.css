@@ -1,0 +1,218 @@
+.main{
+    width: 1500px;
+    background-color: #f1f1f1;
+}
+.parent{
+    position: fixed;
+    top: 0px;
+    border: 2px solid; 
+    width: 100%;
+   height: 70px;
+   background-color: black;
+   color: white;
+   display: flex;
+   justify-content: space-around;
+   align-items: center;
+   z-index: 1000;
+}
+h3{
+    padding: 10px;
+    width: 1500px;
+}
+.child1{
+    width: 1500px;
+    height: 700px;
+}
+img{
+    width: 100%;
+    height: 100%;
+   
+}
+.cafe{
+    position: relative;
+    margin-top: 50px;
+}
+#middle{
+   color: white;
+   font-size: 80px;
+   text-align: center;
+   position: absolute;
+   top: -500px;
+   left: 450px;
+   
+}
+.bottom-left {
+    position: absolute;
+    bottom: 10px;
+    left: 20px;
+    background: black;
+    color: white;
+    padding: 5px 10px;
+    font-size: 15px;
+}
+
+.bottom-right {
+    position: absolute;
+    bottom: 10px;
+    right: 20px;
+    color: white;
+    font-size: 15px;
+}
+.child2{
+    width: 600px;
+    margin-left: 400px;
+}
+.about{
+    padding: 80px 20px;
+    text-align: center;
+    margin-top: -100px;
+
+}
+.about h4{
+    text-align: center;
+    display: inline-block;
+    background-color: black;
+    color: white;
+    padding: 10px 20px;
+    letter-spacing: 3px;
+}
+.para{
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    margin-top: -70px;
+    font-size: 14px;
+}
+
+p{
+    width: 600px;
+  
+} 
+.para1{ 
+    background-color: rgb(193, 217, 225); 
+   
+}
+p{
+    width: 600px;
+    height: 60px;
+}
+.image{
+    width: 600px;
+    height: 500px;
+    margin: 20px 0;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+img{
+    width: 100%;
+    height: 100%;
+}
+#p1{
+    margin-top: -40px;
+}
+.child3{
+    width: 600px;
+    margin-left: 400px;
+}
+.menu{
+    padding: 80px 20px;
+    text-align: center;
+    
+}
+.menu h4{
+    display: inline-block;
+    text-align: center;
+    background-color: black;
+    color: white;
+    padding: 10px 20px;
+    letter-spacing: 3px;
+    margin-bottom: -50px;
+}
+.menu-container{
+    width: 600px;
+    background-color: #fff;
+    box-shadow: 0 2px 8px;
+}
+.tabs{
+    display: flex;
+    width: 600px;
+    border-bottom: 2px solid;
+
+}
+.tab2{
+    flex: 1;
+    padding: 12;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+}
+.tab1{
+    font-size: 16px;
+    background-color: black;
+    color: white;
+    width: 300px;
+}
+.menu-content{
+    padding: 2cap;
+    height: 680px;
+}
+.item{
+    margin-bottom: 15px;
+}
+.item h3{
+    font-size: 18px;
+}
+.item p{
+    font-size: 14px;
+    color: gray;
+}
+.child4{
+    width: 600px;
+  margin: auto;
+}
+.index{
+    padding: 80px 20px;
+}
+.index h3{
+    display: inline-block;
+    background: black;
+    color: white;
+    padding: 10x 20px;
+    letter-spacing: 3px;
+    margin-bottom: 10px;
+    width: 280px;
+    height: 20px;
+}
+#p2{
+    font-size: 20px;
+    margin-top: -50px;
+}
+.map{
+    width: 600px;
+    height: 500px;
+    margin-top: -50px;
+}
+img{
+    width: 100%;
+    margin: 20px 0;
+}
+.info{
+    margin-bottom: -1px;
+}
+#highlight{
+    background-color: black;
+    color: white;
+    padding: 3px 6px;
+    font-size: 12px;
+    width: 30px;
+    height: 10px;
+}
+form input{
+    width: 100%;
+    padding: 12px;
+    margin-bottom:10px;
+    border: 1px solid;
+    font-size: 20px;
+}
+font button{
+    background-color: black;
+    color: white;
+    padding: 10px 16px;
+}
